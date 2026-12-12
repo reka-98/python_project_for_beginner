@@ -2,10 +2,10 @@ import time
 
 print("=== Timer ===")
 
-amount = input("Enter the time in second: ")
+amount = int(input("Enter the time in second: "))
 
 
-for i in range(10,-1,-1):
+for i in range(amount,-1,-1):
     seconds = i % 60
     minutes = (i // 60) % 60
     hours = (i // 3600)
