@@ -59,15 +59,11 @@ print("===== Welcome to function =====")
 
 while Exit:
     print("""                                                                     
-    1. split()
-    2. join()
-    3. map()
-    4. enumerate()
-    5. combining()
-    6. repeating()
-    7. reverse()
-    8. sort() 
-    9. exit()
+1. split()       6. repeating()
+2. join()        7. reverse()
+3. map()         8. sort() 
+4. enumerate()   9. exit()
+5. combining()
     """)
     choice = int(input("choose one: "))
 
